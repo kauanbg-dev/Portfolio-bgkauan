@@ -629,6 +629,10 @@ main {
 }
 
 .resume-card {
+  display: grid;
+  grid-template-columns: minmax(180px, 250px) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
   max-width: 920px;
   padding: 28px;
   border-radius: 28px;
@@ -636,6 +640,28 @@ main {
   background:
     linear-gradient(180deg, rgba(0, 224, 255, 0.07), transparent 140px),
     var(--surface);
+}
+
+.resume-preview {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.resume-preview:hover,
+.resume-preview:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(0, 224, 255, 0.45);
+}
+
+.resume-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .resume-card p {
