@@ -20,7 +20,6 @@
     overlay.setAttribute("hidden", "");
     overlay.setAttribute("aria-hidden", "true");
     root.classList.remove("intro-pending", "intro-leaving");
-    document.body.style.removeProperty("overflow");
   }
 
   function dismiss() {
@@ -41,7 +40,6 @@
 
   overlay.removeAttribute("hidden");
   overlay.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
       overlay.querySelectorAll(".intro-piece").forEach((el) => el.classList.add("is-in"));
