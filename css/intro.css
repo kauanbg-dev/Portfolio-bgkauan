@@ -2,7 +2,11 @@
   display: none;
 }
 
-html.intro-pending {
+html.intro-pending body,
+html.intro-leaving body {
+  position: fixed;
+  inset: 0;
+  width: 100%;
   overflow: hidden;
 }
 
