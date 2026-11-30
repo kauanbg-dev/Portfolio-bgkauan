@@ -127,6 +127,8 @@ const translations = {
       download: "Baixar PDF",
       file: "./Curriculo_Kauan_Borges.pdf",
       downloadName: "Curriculo_Kauan_Borges.pdf",
+      preview: "./img/curriculo-preview.jpg",
+      previewAlt: "Primeira página do currículo de Kauan Borges",
     },
     contact: {
       kicker: "Contato",
@@ -266,6 +268,8 @@ const translations = {
       download: "Download PDF",
       file: "./Resume_Kauan_Borges.pdf",
       downloadName: "Resume_Kauan_Borges.pdf",
+      preview: "./img/resume-preview.jpg",
+      previewAlt: "First page of Kauan Borges's resume",
     },
     contact: {
       kicker: "Contact",
@@ -346,6 +350,10 @@ function applyLang(lang) {
 
   document.querySelectorAll("[data-resume-download]").forEach((el) => {
     el.setAttribute("download", dictionary.resume.downloadName);
+  });
+
+  document.querySelectorAll("[data-resume-preview]").forEach((el) => {
+    el.setAttribute("src", dictionary.resume.preview);
   });
 
   const langGroup = document.querySelector(".lang-switch");

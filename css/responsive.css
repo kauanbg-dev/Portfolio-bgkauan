@@ -214,7 +214,17 @@
   }
 
   .resume-card {
+    grid-template-columns: 1fr;
+    justify-items: center;
     padding: 18px;
+  }
+
+  .resume-preview {
+    width: min(220px, 70%);
+  }
+
+  .resume-aside {
+    width: 100%;
   }
 
   .resume-buttons {
