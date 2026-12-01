@@ -209,8 +209,8 @@
     scroll-margin-top: 140px;
   }
 
-  #contato {
-    margin-top: 104px;
+  .contact-grid {
+    grid-template-columns: 1fr;
   }
 
   .resume-card {
@@ -307,27 +307,16 @@
   }
 
   .contact-panel {
-    padding: 14px;
-  }
-
-  .contact-grid {
-    grid-template-columns: 1fr;
+    padding: 18px;
   }
 
   .contact-card {
-    flex-direction: row;
-    align-items: center;
-    min-height: 0;
-    gap: 12px;
-    padding: 12px;
+    padding: 12px 14px;
   }
 
-  .contact-copy {
-    flex: 1;
-  }
-
-  .contact-open {
-    margin-top: 0;
+  .contact-card:hover,
+  .contact-card:focus-visible {
+    transform: none;
   }
 
   .skills-grid {
