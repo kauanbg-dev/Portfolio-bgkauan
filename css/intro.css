@@ -109,8 +109,44 @@ html.intro-pending .intro[hidden] {
 }
 
 .intro-portrait {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
   width: min(300px, 100%);
   justify-self: end;
+}
+
+.intro-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.intro-social a {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--text-soft);
+  background: var(--surface-2);
+  border: 1px solid var(--border-2);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.intro-social a:hover,
+.intro-social a:focus-visible {
+  color: var(--accent-text);
+  border-color: rgba(0, 224, 255, 0.4);
+  background: rgba(0, 224, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.intro-social svg {
+  width: 18px;
+  height: 18px;
+  display: block;
 }
 
 .intro-photo {
@@ -194,6 +230,17 @@ html.intro-leaving .intro-stage {
     order: 1;
     width: clamp(128px, 40vw, 176px);
     justify-self: center;
+    gap: 14px;
+  }
+
+  .intro-social a {
+    width: 40px;
+    height: 40px;
+  }
+
+  .intro-social a:hover,
+  .intro-social a:focus-visible {
+    transform: none;
   }
 
   .intro-copy {
