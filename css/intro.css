@@ -27,6 +27,13 @@ html.intro-pending .intro[hidden] {
   display: block;
 }
 
+.intro-theme {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  right: max(4%, env(safe-area-inset-right));
+  z-index: 2;
+}
+
 .intro-stage {
   position: relative;
   width: min(1120px, 100%);
