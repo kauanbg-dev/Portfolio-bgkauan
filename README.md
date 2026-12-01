@@ -14,7 +14,7 @@ HTML · CSS · JavaScript · deploy na Vercel
 
 Aplicação web de controle financeiro com autenticação, receitas e despesas, categorização, gráficos mensais, planilha e exportação CSV. PostgreSQL.
 
-[Site](https://bg-finance.onrender.com) · [Código](https://github.com/kauanbg-dev/bg-finance)
+[Site](https://bg-finance-delta.vercel.app) · [Código](https://github.com/kauanbg-dev/bg-finance)
 
 ![BG Finance](./img/preview-bgfinance.png)
 
