@@ -107,7 +107,7 @@ const translations = {
         "Aplicação desenvolvida em React para consulta de CEP, feriados e instituições bancárias utilizando a BrasilAPI. Possui histórico de pesquisas armazenado no navegador e interface responsiva.",
       acheiAlt: "Tela do Achei Buscador com CEP, feriados e bancos",
       finance:
-        "Aplicação web de controle financeiro com autenticação de usuários, gerenciamento de receitas e despesas, categorização de lançamentos e gráficos para acompanhamento mensal. Possui visualização em formato de planilha, tema claro/escuro e exportação de dados em CSV.",
+        "Controle financeiro com login, painel de saldo, cartões, dívidas, assinaturas, investimentos e gráficos. Tema claro/escuro, PWA instalável e exportação em CSV.",
       financeAlt: "Painel do BG Finance com saldo, gráficos e lançamentos",
       pilates:
         "Site institucional responsivo desenvolvido para um estúdio de Pilates, com apresentação de serviços, navegação otimizada e chamadas para ação direcionadas ao contato com o cliente.",
@@ -248,7 +248,7 @@ const translations = {
         "React application for looking up ZIP codes, holidays, and banks via BrasilAPI. Search history is stored in the browser, with a responsive interface.",
       acheiAlt: "Achei Buscador screen with ZIP, holidays, and banks",
       finance:
-        "Web application for personal finance with user authentication, income and expense management, categorized entries, and charts for monthly tracking. Includes a spreadsheet-style view, light/dark theme, and CSV data export.",
+        "Personal finance app with login, a balance dashboard, cards, debts, subscriptions, investments, and charts. Light/dark theme, installable PWA, and CSV export.",
       financeAlt: "BG Finance dashboard with balance, charts, and entries",
       pilates:
         "Responsive institutional website for a Pilates studio, with service presentation, streamlined navigation, and calls to action that lead visitors to get in touch.",
