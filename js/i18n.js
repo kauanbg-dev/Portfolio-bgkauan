@@ -107,7 +107,7 @@ const translations = {
         "Aplicação desenvolvida em React para consulta de CEP, feriados e instituições bancárias utilizando a BrasilAPI. Possui histórico de pesquisas armazenado no navegador e interface responsiva.",
       acheiAlt: "Tela do Achei Buscador com CEP, feriados e bancos",
       finance:
-        "Controle financeiro com login, painel de saldo, cartões, dívidas, assinaturas, investimentos e gráficos. Tema claro/escuro, PWA instalável e exportação em CSV.",
+        "Controle financeiro com login por e-mail ou Google, painel de saldo, cartões, dívidas, assinaturas, investimentos e gráficos. Dá para lançar pelo Telegram, instalar como PWA e exportar em CSV.",
       financeAlt: "Painel do BG Finance com saldo, gráficos e lançamentos",
       pilates:
         "Site institucional responsivo desenvolvido para um estúdio de Pilates, com apresentação de serviços, navegação otimizada e chamadas para ação direcionadas ao contato com o cliente.",
@@ -125,9 +125,9 @@ const translations = {
       text: "Currículo com formação, stack e projetos, pronto para uma leitura rápida ou para um processo seletivo.",
       view: "Visualizar currículo",
       download: "Baixar PDF",
-      file: "./Curriculo_Kauan_Borges.pdf?v=2",
+      file: "./Curriculo_Kauan_Borges.pdf?v=3",
       downloadName: "Curriculo_Kauan_Borges.pdf",
-      preview: "./img/curriculo-preview.jpg?v=2",
+      preview: "./img/curriculo-preview.jpg?v=3",
       previewAlt: "Primeira página do currículo de Kauan Borges",
     },
     contact: {
@@ -248,7 +248,7 @@ const translations = {
         "React application for looking up ZIP codes, holidays, and banks via BrasilAPI. Search history is stored in the browser, with a responsive interface.",
       acheiAlt: "Achei Buscador screen with ZIP, holidays, and banks",
       finance:
-        "Personal finance app with login, a balance dashboard, cards, debts, subscriptions, investments, and charts. Light/dark theme, installable PWA, and CSV export.",
+        "Personal finance app with email or Google login, a balance dashboard, cards, debts, subscriptions, investments, and charts. Entries can come in through Telegram, the app installs as a PWA, and data exports to CSV.",
       financeAlt: "BG Finance dashboard with balance, charts, and entries",
       pilates:
         "Responsive institutional website for a Pilates studio, with service presentation, streamlined navigation, and calls to action that lead visitors to get in touch.",
@@ -266,9 +266,9 @@ const translations = {
       text: "A resume with education, stack, and projects, ready for a quick read or a job application.",
       view: "View resume",
       download: "Download PDF",
-      file: "./Resume_Kauan_Borges.pdf?v=2",
+      file: "./Resume_Kauan_Borges.pdf?v=3",
       downloadName: "Resume_Kauan_Borges.pdf",
-      preview: "./img/resume-preview.jpg?v=2",
+      preview: "./img/resume-preview.jpg?v=3",
       previewAlt: "First page of Kauan Borges's resume",
     },
     contact: {
