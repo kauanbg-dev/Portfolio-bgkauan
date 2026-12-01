@@ -14,7 +14,7 @@ HTML · CSS · JavaScript · deploy na Vercel
 
 Controle financeiro com login por e-mail ou Google, cartões, dívidas, assinaturas, investimentos e gráficos. Lançamentos pelo Telegram, PWA e exportação CSV. Node.js, Express, PostgreSQL (Neon) e Chart.js, na Vercel.
 
-[Site](https://bg-finance-delta.vercel.app) · [Código](https://github.com/kauanbg-dev/bg-finance)
+[Site](https://bgfinancee.vercel.app/) · [Código](https://github.com/kauanbg-dev/bg-finance)
 
 ![BG Finance](./img/preview-bgfinance.png)
 
