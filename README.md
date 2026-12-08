@@ -10,14 +10,6 @@ HTML · CSS · JavaScript · deploy na Vercel
 
 ## Projetos em destaque
 
-### Campinho
-
-Lista do futebol semanal: convite no grupo, confirmação pelo celular, lista de espera, sorteio de times e coletes, cronômetro e ranking de gols. Next.js, TypeScript, Tailwind e PostgreSQL (Neon), na Vercel.
-
-[Site](https://campinn.vercel.app/) · [Código](https://github.com/kauanbg-dev/campinho)
-
-![Campinho](./img/preview-campinho.png)
-
 ### BG Finance
 
 Controle financeiro com login por e-mail ou Google, cartões, dívidas, assinaturas, investimentos e gráficos. Lançamentos pelo Telegram, PWA e exportação CSV. Node.js, Express, PostgreSQL (Neon) e Chart.js, na Vercel.
@@ -25,6 +17,14 @@ Controle financeiro com login por e-mail ou Google, cartões, dívidas, assinatu
 [Site](https://bgfinancee.vercel.app/) · [Código](https://github.com/kauanbg-dev/bg-finance)
 
 ![BG Finance](./img/preview-bgfinance.png)
+
+### Campinho
+
+Lista do futebol semanal: convite no grupo, confirmação pelo celular, lista de espera, sorteio de times e coletes, cronômetro e ranking de gols. Next.js, TypeScript, Tailwind e PostgreSQL (Neon), na Vercel.
+
+[Site](https://campinn.vercel.app/) · [Código](https://github.com/kauanbg-dev/campinho)
+
+![Campinho](./img/preview-campinho.png)
 
 ### Achei Buscador
 

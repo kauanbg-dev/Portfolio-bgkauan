@@ -128,9 +128,9 @@ const translations = {
       text: "Currículo com formação, stack e projetos, pronto para uma leitura rápida ou para um processo seletivo.",
       view: "Visualizar currículo",
       download: "Baixar PDF",
-      file: "./Curriculo_Kauan_Borges.pdf?v=4",
+      file: "./Curriculo_Kauan_Borges.pdf?v=5",
       downloadName: "Curriculo_Kauan_Borges.pdf",
-      preview: "./img/curriculo-preview.jpg?v=4",
+      preview: "./img/curriculo-preview.jpg?v=5",
       previewAlt: "Primeira página do currículo de Kauan Borges",
     },
     contact: {
@@ -270,9 +270,9 @@ const translations = {
       text: "A resume with education, stack, and projects, ready for a quick read or a job application.",
       view: "View resume",
       download: "Download PDF",
-      file: "./Resume_Kauan_Borges.pdf?v=4",
+      file: "./Resume_Kauan_Borges.pdf?v=5",
       downloadName: "Resume_Kauan_Borges.pdf",
-      preview: "./img/resume-preview.jpg?v=4",
+      preview: "./img/resume-preview.jpg?v=5",
       previewAlt: "First page of Kauan Borges's resume",
     },
     contact: {
