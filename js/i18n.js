@@ -118,6 +118,9 @@ const translations = {
       adois:
         "Aplicação web progressiva (PWA) para registro e acompanhamento de gastos compartilhados, permitindo identificar quem realizou cada pagamento e sincronizar as informações entre dispositivos por um código de casal persistido em Redis.",
       adoisAlt: "Tela do A Dois com resumo mensal do casal",
+      campinho:
+        "Lista do futebol semanal: quem organiza cria o jogo e manda o convite no grupo, e cada um confirma pelo celular. Tem lista de espera, sorteio de times e de quem lava os coletes, cronômetro com apito e ranking de gols.",
+      campinhoAlt: "Lista de confirmados do Campinho com vagas e botões Eu vou e Hoje não",
     },
     resume: {
       kicker: "Currículo",
@@ -257,6 +260,9 @@ const translations = {
       adois:
         "Progressive web app (PWA) for logging and tracking shared expenses, showing who paid each outing and syncing the same couple account across devices through a shared code persisted in Redis.",
       adoisAlt: "A Dois monthly summary screen for the couple",
+      campinho:
+        "Sign-up list for a weekly pickup soccer game: the organizer creates the match and shares the invite in the group chat, and everyone confirms from their phone. Includes a waitlist, team and bib-washing draws, a match timer with whistle, and a goal ranking.",
+      campinhoAlt: "Campinho confirmed-players list with open spots and I'm in / Not today buttons",
     },
     resume: {
       kicker: "Resume",
